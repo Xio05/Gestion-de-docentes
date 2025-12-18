@@ -1,0 +1,301 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.PL.WebAPI\\Instituto.PL.WebAPI.csproj": {}
+  },
+  "projects": {
+    "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BC\\Instituto.BL.BC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BC\\Instituto.BL.BC.csproj",
+        "projectName": "Instituto.BL.BC",
+        "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BC\\Instituto.BL.BC.csproj",
+        "packagesPath": "C:\\Users\\Maeve\\.nuget\\packages\\",
+        "outputPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BC\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Maeve\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj": {
+                "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj"
+              },
+              "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.DL.DALC\\Instituto.DL.DALC.csproj": {
+                "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.DL.DALC\\Instituto.DL.DALC.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj",
+        "projectName": "Instituto.BL.BE",
+        "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj",
+        "packagesPath": "C:\\Users\\Maeve\\.nuget\\packages\\",
+        "outputPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Maeve\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.DL.DALC\\Instituto.DL.DALC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.DL.DALC\\Instituto.DL.DALC.csproj",
+        "projectName": "Instituto.DL.DALC",
+        "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.DL.DALC\\Instituto.DL.DALC.csproj",
+        "packagesPath": "C:\\Users\\Maeve\\.nuget\\packages\\",
+        "outputPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.DL.DALC\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Maeve\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj": {
+                "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.PL.WebAPI\\Instituto.PL.WebAPI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.PL.WebAPI\\Instituto.PL.WebAPI.csproj",
+        "projectName": "Instituto.PL.WebAPI",
+        "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.PL.WebAPI\\Instituto.PL.WebAPI.csproj",
+        "packagesPath": "C:\\Users\\Maeve\\.nuget\\packages\\",
+        "outputPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.PL.WebAPI\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Maeve\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BC\\Instituto.BL.BC.csproj": {
+                "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BC\\Instituto.BL.BC.csproj"
+              },
+              "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj": {
+                "projectPath": "E:\\quinto ciclo\\Desarrolo de servicios web 1\\Proyecto\\Proyecto de servicios web\\Instituto\\Instituto.BL.BE\\Instituto.BL.BE.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.2.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

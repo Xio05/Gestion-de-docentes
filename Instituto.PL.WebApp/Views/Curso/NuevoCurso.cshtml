@@ -1,0 +1,104 @@
+﻿@*
+    Vista para registrar un nuevo curso
+*@
+@model List<Instituto.BL.BE.DocenteBE>
+
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f0f0;
+        }
+
+        .form-container {
+            width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+            button:hover {
+                background: #0056b3;
+            }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Registrar Nuevo Curso</h2>
+
+        <form method="post">
+
+            <div>
+                <label>Nombre del Curso:</label>
+                <input type="text" required name="nombre" />
+            </div>
+
+            <div>
+                <label>Créditos:</label>
+                <input type="number" required name="creditos" />
+            </div>
+
+            <div>
+                <label>Docente:</label>
+                <select name="docenteID" required>
+                    @foreach (var docente in (List<Instituto.BL.BE.DocenteBE>)ViewBag.Docentes)
+                    {
+                        <option value="@docente.DocenteID">
+                            @docente.Nombre @docente.Apellido
+                        </option>
+                    }
+                </select>
+
+            </div>
+
+            <div>
+                <label>Estado:</label>
+                <select name="estadoID" required>
+                    <option value="">Seleccione un estado</option>
+                    <option value="1">Activo</option>
+                    <option value="2">Inactivo</option>
+                </select>
+            </div>
+
+            <div>
+                <button type="submit">Guardar Curso</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\quinto ciclo\\xiomara\\Instituto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27ED3F30-FE06-475E-815E-5E5C78A4EE4F}|Instituto.DL.DALC\\Instituto.DL.DALC.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.dl.dalc\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27ED3F30-FE06-475E-815E-5E5C78A4EE4F}|Instituto.DL.DALC\\Instituto.DL.DALC.csproj|solutionrelative:instituto.dl.dalc\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27ED3F30-FE06-475E-815E-5E5C78A4EE4F}|Instituto.DL.DALC\\Instituto.DL.DALC.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.dl.dalc\\docentedalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27ED3F30-FE06-475E-815E-5E5C78A4EE4F}|Instituto.DL.DALC\\Instituto.DL.DALC.csproj|solutionrelative:instituto.dl.dalc\\docentedalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27ED3F30-FE06-475E-815E-5E5C78A4EE4F}|Instituto.DL.DALC\\Instituto.DL.DALC.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.dl.dalc\\cursodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27ED3F30-FE06-475E-815E-5E5C78A4EE4F}|Instituto.DL.DALC\\Instituto.DL.DALC.csproj|solutionrelative:instituto.dl.dalc\\cursodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\models\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\models\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\models\\docentemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\models\\docentemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\models\\cursomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\models\\cursomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\models\\alumnomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\models\\alumnomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\views\\docente\\editardocente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\views\\docente\\editardocente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\controllers\\docentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\controllers\\docentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60311153-596A-4C52-9EAE-3505E196A798}|WebAppi.instituto\\WebAppi.instituto.csproj|e:\\quinto ciclo\\xiomara\\instituto\\webappi.instituto\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60311153-596A-4C52-9EAE-3505E196A798}|WebAppi.instituto\\WebAppi.instituto.csproj|solutionrelative:webappi.instituto\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60311153-596A-4C52-9EAE-3505E196A798}|WebAppi.instituto\\WebAppi.instituto.csproj|e:\\quinto ciclo\\xiomara\\instituto\\webappi.instituto\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60311153-596A-4C52-9EAE-3505E196A798}|WebAppi.instituto\\WebAppi.instituto.csproj|solutionrelative:webappi.instituto\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\views\\curso\\curso.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\views\\curso\\curso.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|e:\\quinto ciclo\\xiomara\\instituto\\instituto.pl.webapp\\views\\curso\\vercurso.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEB067BD-34F5-4CC0-BF04-034F801B4DD4}|Instituto.PL.WebApp\\Instituto.PL.WebApp.csproj|solutionrelative:instituto.pl.webapp\\views\\curso\\vercurso.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DocenteDALC.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.DL.DALC\\DocenteDALC.cs",
+              "RelativeDocumentMoniker": "Instituto.DL.DALC\\DocenteDALC.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.DL.DALC\\DocenteDALC.cs",
+              "RelativeToolTip": "Instituto.DL.DALC\\DocenteDALC.cs",
+              "ViewState": "AgIAAKUAAAAAxUAJbzQqwBgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:15:25.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.DL.DALC\\Conexion.cs",
+              "RelativeDocumentMoniker": "Instituto.DL.DALC\\Conexion.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.DL.DALC\\Conexion.cs",
+              "RelativeToolTip": "Instituto.DL.DALC\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:50:03.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioModel.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\UsuarioModel.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Models\\UsuarioModel.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\UsuarioModel.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Models\\UsuarioModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T23:33:57.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CursoDALC.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.DL.DALC\\CursoDALC.cs",
+              "RelativeDocumentMoniker": "Instituto.DL.DALC\\CursoDALC.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.DL.DALC\\CursoDALC.cs",
+              "RelativeToolTip": "Instituto.DL.DALC\\CursoDALC.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAEwBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:14:29.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AlumnoModel.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\AlumnoModel.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Models\\AlumnoModel.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\AlumnoModel.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Models\\AlumnoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T23:33:52.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CursoModel.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\CursoModel.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Models\\CursoModel.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\CursoModel.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Models\\CursoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T23:33:54.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T23:33:56.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Reporte\\Index.cshtml",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Views\\Reporte\\Index.cshtml",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Reporte\\Index.cshtml",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Views\\Reporte\\Index.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAD4v6gAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T23:04:03.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DocenteController.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Controllers\\DocenteController.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Controllers\\DocenteController.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Controllers\\DocenteController.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Controllers\\DocenteController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAQwFUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:01:08.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocenteModel.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\DocenteModel.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Models\\DocenteModel.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Models\\DocenteModel.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Models\\DocenteModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T23:33:55.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\WebAppi.instituto\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebAppi.instituto\\WeatherForecast.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\WebAppi.instituto\\WeatherForecast.cs",
+              "RelativeToolTip": "WebAppi.instituto\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:36:45.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditarDocente.cshtml",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Docente\\EditarDocente.cshtml",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Views\\Docente\\EditarDocente.cshtml",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Docente\\EditarDocente.cshtml",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Views\\Docente\\EditarDocente.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAvwG0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T22:02:12.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\WebAppi.instituto\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebAppi.instituto\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\WebAppi.instituto\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebAppi.instituto\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:36:49.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAcwE0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T17:14:27.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CursoController.cs",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Controllers\\CursoController.cs",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Controllers\\CursoController.cs",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Controllers\\CursoController.cs",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Controllers\\CursoController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAIAwwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:06:25.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Curso.cshtml",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Curso\\Curso.cshtml",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Views\\Curso\\Curso.cshtml",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Curso\\Curso.cshtml",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Views\\Curso\\Curso.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwFUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T01:00:46.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VerCurso.cshtml",
+              "DocumentMoniker": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Curso\\VerCurso.cshtml",
+              "RelativeDocumentMoniker": "Instituto.PL.WebApp\\Views\\Curso\\VerCurso.cshtml",
+              "ToolTip": "E:\\quinto ciclo\\xiomara\\Instituto\\Instituto.PL.WebApp\\Views\\Curso\\VerCurso.cshtml",
+              "RelativeToolTip": "Instituto.PL.WebApp\\Views\\Curso\\VerCurso.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAwwEkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T00:59:46.146Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

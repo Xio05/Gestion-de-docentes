@@ -1,0 +1,135 @@
+@model List<Instituto.BL.BE.CursoVistaBE>
+@{
+    ViewData["Title"] = "Vista de Cursos";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista de Cursos - Instituto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8fafc;
+            min-height: 100vh;
+        }
+        
+        .header {
+            background: #2563eb;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .header h1 {
+            font-size: 1.5rem;
+        }
+        
+        .logout-btn {
+            background: #dc2626;
+            color: white;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .logout-btn:hover {
+            background: #b91c1c;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        
+        .welcome-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .course-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid #2563eb;
+        }
+        
+        .course-card h3 {
+            color: #2563eb;
+            margin-bottom: 1rem;
+        }
+        
+        .course-info {
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎓 Instituto - Vista de Cursos</h1>
+        <div>
+            <span>Bienvenido: @Context.Session.GetString("Usuario")</span>
+            <a href="@Url.Action("Logout", "Login")" class="logout-btn">Cerrar Sesión</a>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="welcome-card">
+            <h2>Bienvenido al Sistema de Cursos</h2>
+            <p>Aquí puedes ver la información de los cursos activos disponibles</p>
+        </div>
+        
+        <div class="courses-grid">
+            @if (Model != null && Model.Any())
+            {
+                @foreach (var curso in Model)
+                {
+                    <div class="course-card">
+                        <h3>@curso.CursoNombre</h3>
+                        <div class="course-info"><strong>Créditos:</strong> @curso.Creditos</div>
+                        <div class="course-info"><strong>Docente:</strong> @curso.DocenteNombre @curso.DocenteApellido</div>
+                        @if (!string.IsNullOrEmpty(curso.DocenteEspecialidad))
+                        {
+                            <div class="course-info"><strong>Especialidad:</strong> @curso.DocenteEspecialidad</div>
+                        }
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="course-card">
+                    <h3>No hay cursos activos</h3>
+                    <div class="course-info">Actualmente no hay cursos disponibles.</div>
+                </div>
+            }
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reportes de Docentes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .filters {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .filters h3 {
+            color: #2563eb;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: bold;
+        }
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .btn-generar {
+            background: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        .btn-limpiar {
+            background: #6c757d;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        .info-bar {
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #2563eb;
+            color: white;
+        }
+        .btn-volver {
+            background: #6c757d;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .filter-row {
+            display: flex;
+            gap: 20px;
+            align-items: end;
+        }
+        .filter-col {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Reportes de Docentes</h2>
+
+    <form method="get">
+        <div class="filters">
+            <h3>Filtros de Búsqueda</h3>
+            <div class="filter-row">
+                <div class="filter-col">
+                    <label>Docente:</label>
+                    <select name="docenteID">
+                        <option value="">Todos</option>
+                        @foreach (var docente in ViewBag.Docentes)
+                        {
+                            if (ViewBag.DocenteSeleccionado == docente.DocenteID)
+                            {
+                                <option value="@docente.DocenteID" selected>@docente.Nombre @docente.Apellido</option>
+                            }
+                            else
+                            {
+                                <option value="@docente.DocenteID">@docente.Nombre @docente.Apellido</option>
+                            }
+                        }
+                    </select>
+                </div>
+                <div class="filter-col">
+                    <label>Curso:</label>
+                    <select name="cursoID">
+                        <option value="">Todos</option>
+                        @foreach (var curso in ViewBag.Cursos)
+                        {
+                            if (ViewBag.CursoSeleccionado == curso.cursoID)
+                            {
+                                <option value="@curso.cursoID" selected>@curso.cursoNombre</option>
+                            }
+                            else
+                            {
+                                <option value="@curso.cursoID">@curso.cursoNombre</option>
+                            }
+                        }
+                    </select>
+                </div>
+                <div class="filter-col">
+                    <button type="submit" class="btn-generar">Generar Reporte</button>
+                    <a href="/Reporte/Index" class="btn-limpiar">Limpiar Filtros</a>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <div class="info-bar">Mostrando @ViewBag.TotalRegistros registros</div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Docente</th>
+                <th>Cursos</th>
+                <th>Email</th>
+                <th>Teléfono</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var docente in ViewBag.DocentesFiltrados)
+            {
+                <tr>
+                    <td>@docente.DocenteID</td>
+                    <td>@docente.Nombre @docente.Apellido</td>
+                    <td>@docente.CursosAsignados</td>
+                    <td>@docente.Email</td>
+                    <td>@docente.Telefono</td>
+                    <td>@docente.Estado?.EstadoNombre</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    
+    <!-- Gráfico de Estados -->
+    <div style="margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+        <h3 style="color: #2563eb; margin-bottom: 20px;">Estadísticas de Docentes</h3>
+        <div style="display: flex; justify-content: center; align-items: center; gap: 40px;">
+            <div style="text-align: center;">
+                <div style="width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(#28a745 0deg @(ViewBag.DocentesActivos * 360 / (ViewBag.DocentesActivos + ViewBag.DocentesInactivos))deg, #dc3545 @(ViewBag.DocentesActivos * 360 / (ViewBag.DocentesActivos + ViewBag.DocentesInactivos))deg 360deg); margin: 0 auto;"></div>
+            </div>
+            <div>
+                <div style="margin-bottom: 15px;">
+                    <span style="display: inline-block; width: 20px; height: 20px; background: #28a745; margin-right: 10px;"></span>
+                    <strong>Activos: @ViewBag.DocentesActivos</strong>
+                </div>
+                <div>
+                    <span style="display: inline-block; width: 20px; height: 20px; background: #dc3545; margin-right: 10px;"></span>
+                    <strong>Inactivos: @ViewBag.DocentesInactivos</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Botones de Exportación -->
+    <div style="margin-top: 20px; text-align: center;">
+        <button onclick="exportarExcel()" style="background: #28a745; color: white; padding: 12px 25px; border: none; border-radius: 5px; margin-right: 15px; font-weight: bold; cursor: pointer;">
+            📈 Exportar a Excel
+        </button>
+        <button onclick="exportarWord()" style="background: #0d6efd; color: white; padding: 12px 25px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">
+            📄 Exportar a Word
+        </button>
+    </div>
+    
+    <a href="/Home/Index" class="btn-volver">Volver al Menú</a>
+</div>
+
+<script>
+function exportarExcel() {
+    var tabla = document.querySelector('table');
+    var html = tabla.outerHTML;
+    var url = 'data:application/vnd.ms-excel,' + encodeURIComponent(html);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'Reporte_Docentes.xls';
+    link.click();
+}
+
+function exportarWord() {
+    var tabla = document.querySelector('table');
+    var html = '<html><head><meta charset="utf-8"><title>Reporte de Docentes</title></head><body><h1>Reporte de Docentes</h1>' + tabla.outerHTML + '</body></html>';
+    var url = 'data:application/vnd.ms-word,' + encodeURIComponent(html);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'Reporte_Docentes.doc';
+    link.click();
+}
+</script>
+
+</body>
+</html>

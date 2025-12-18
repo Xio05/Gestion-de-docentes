@@ -1,0 +1,147 @@
+@model List<Instituto.BL.BE.DocenteBE>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestión de Docentes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .btn-nuevo {
+            background: #2563eb;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .btn-nuevo:hover {
+            background: #1d4ed8;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #2563eb;
+            color: white;
+        }
+        .btn-accion {
+            padding: 5px 10px;
+            margin: 0 5px;
+            text-decoration: none;
+            border-radius: 3px;
+            font-size: 0.9rem;
+        }
+        .btn-ver {
+            background: #28a745;
+            color: white;
+        }
+        .btn-editar {
+            background: #ffc107;
+            color: black;
+        }
+        .btn-borrar {
+            background: #dc3545;
+            color: white;
+        }
+        .btn-volver {
+            background: #6c757d;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Gestión de Docentes</h2>
+        
+        @if (TempData["MensajeError"] != null)
+        {
+            <div style="background: #f8d7da; color: #721c24; padding: 10px; border-radius: 5px; margin-bottom: 15px; border: 1px solid #f5c6cb;">
+                @TempData["MensajeError"]
+            </div>
+        }
+        
+        @if (TempData["MensajeExito"] != null)
+        {
+            <div style="background: #d4edda; color: #155724; padding: 10px; border-radius: 5px; margin-bottom: 15px; border: 1px solid #c3e6cb;">
+                @TempData["MensajeExito"]
+            </div>
+        }
+        
+        <a href="/Docente/Crear" class="btn-nuevo">+ Crear Nuevo Docente</a>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Cursos Asignados</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var docente in Model)
+                {
+                    <tr>
+                        <td>@docente.DocenteID</td>
+                        <td>@docente.Nombre @docente.Apellido</td>
+                        <td>@docente.Email</td>
+                        <td>@docente.Telefono</td>
+                        <td>@docente.CursosAsignados</td>
+                        <td>@docente.Estado?.EstadoNombre</td>
+                        <td>
+                            <a href="/Docente/Ver/@docente.DocenteID" class="btn-accion btn-ver">Ver</a>
+                            <a href="/Docente/Editar/@docente.DocenteID" class="btn-accion btn-editar">Editar</a>
+                            <a href="/Docente/Borrar/@docente.DocenteID" class="btn-accion btn-borrar" onclick="return confirmarEliminacion('@docente.Nombre @docente.Apellido')">Borrar</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        
+        <a href="/Home/Index" class="btn-volver">Volver al Menú</a>
+    </div>
+    
+    <script>
+        function confirmarEliminacion(nombreDocente) {
+            return confirm('¿Está seguro de eliminar al docente ' + nombreDocente + '?\n\nNota: No se podrá eliminar si tiene cursos asignados.');
+        }
+    </script>
+</body>
+</html>

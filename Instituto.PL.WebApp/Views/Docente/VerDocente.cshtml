@@ -1,0 +1,90 @@
+@model Instituto.BL.BE.DocenteBE
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ver Docente</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #2563eb;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            max-width: 600px;
+            margin-top: 100px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .info-group {
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 5px;
+        }
+        .info-group label {
+            font-weight: bold;
+            color: #333;
+        }
+        .info-group p {
+            margin-top: 5px;
+            color: #555;
+        }
+        .btn-volver {
+            background: #6c757d;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Detalles del Docente</h2>
+        
+        <div class="info-group">
+            <label>ID:</label>
+            <p>@Model.DocenteID</p>
+        </div>
+        
+        <div class="info-group">
+            <label>Nombre Completo:</label>
+            <p>@Model.Nombre @Model.Apellido</p>
+        </div>
+        
+        
+        <div class="info-group">
+            <label>Email:</label>
+            <p>@Model.Email</p>
+        </div>
+        
+        <div class="info-group">
+            <label>Teléfono:</label>
+            <p>@Model.Telefono</p>
+        </div>
+        
+        <div class="info-group">
+            <label>Estado:</label>
+            <p>@Model.Estado?.EstadoNombre</p>
+        </div>
+        
+        <a href="/Docente/Index" class="btn-volver">Volver a la Lista</a>
+    </div>
+</body>
+</html>

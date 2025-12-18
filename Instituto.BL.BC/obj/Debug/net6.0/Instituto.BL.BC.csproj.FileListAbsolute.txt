@@ -1,0 +1,170 @@
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.deps.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.AssemblyReference.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfoInputs.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.AssemblyInfo.cs
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Institut.3C016ABD.Up2Date
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\refint\Instituto.BL.BC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.BL.BC\obj\Debug\net6.0\ref\Instituto.BL.BC.dll

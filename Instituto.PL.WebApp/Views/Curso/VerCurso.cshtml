@@ -1,0 +1,110 @@
+﻿@model Instituto.BL.BE.CursoBE
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detalles del Curso</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 600px;
+            margin-top: 80px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            color: #2563eb;
+            text-align: center;
+        }
+
+        .info-group {
+            margin-bottom: 15px;
+            padding: 12px 15px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+            .info-group:hover {
+                background: #e3f2fd;
+            }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        p {
+            margin: 0;
+            color: #555;
+        }
+
+        .btn-volver {
+            background: #2563eb;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            display: inline-block;
+            margin-top: 25px;
+            transition: background 0.3s;
+        }
+
+            .btn-volver:hover {
+                background: #1e40af;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Detalles del Curso</h2>
+
+        <div class="info-group">
+            <label>ID:</label>
+            <p>@Model.cursoID</p>
+        </div>
+
+        <div class="info-group">
+            <label>Nombre del Curso:</label>
+            <p>@Model.cursoNombre</p>
+        </div>
+
+        <div class="info-group">
+            <label>Créditos:</label>
+            <p>@Model.cursoCreditos</p>
+        </div>
+
+        <div class="info-group">
+            <label>Docente:</label>
+            <p>@Model.docenteBE?.Nombre @Model.docenteBE?.Apellido</p>
+        </div>
+
+        <div class="info-group">
+            <label>Estado:</label>
+            <p>@Model.estadoBE?.EstadoNombre</p>
+        </div>
+
+        <a href="@Url.Action("Index", "Curso")" class="btn-volver">Volver</a>
+    </div>
+</body>
+</html>

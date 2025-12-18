@@ -1,0 +1,453 @@
+e:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+e:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.Instituto.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.build.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.Instituto.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.build.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.endpoints.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjimswa.dswa.cache.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.endpoints.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjimswa.dswa.cache.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.endpoints.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjimswa.dswa.cache.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\swae.build.ex.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.endpoints.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjimswa.dswa.cache.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.Instituto.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.build.Instituto.PL.WebApp.props
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Instituto.PL.WebApp.props
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Instituto.PL.WebApp.props
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.Instituto.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.build.Instituto.PL.WebApp.props
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Instituto.PL.WebApp.props
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Instituto.PL.WebApp.props
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.Instituto.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.build.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Instituto.PL.WebApp.props
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.Development.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\appsettings.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.staticwebassets.runtime.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.exe
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.deps.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.runtimeconfig.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.BL.BC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.AssemblyReference.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfoInputs.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.AssemblyInfo.cs
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.RazorAssemblyInfo.cs
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.build.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.development.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.Instituto.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.build.Instituto.PL.WebApp.props
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Instituto.PL.WebApp.props
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Instituto.PL.WebApp.props
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\staticwebassets.pack.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\bundle\Instituto.PL.WebApp.styles.css
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\scopedcss\projectbundle\Instituto.PL.WebApp.bundle.scp.css
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Institut.C96B5E67.Up2Date
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\refint\Instituto.PL.WebApp.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\Instituto.PL.WebApp.genruntimeconfig.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\obj\Debug\net6.0\ref\Instituto.PL.WebApp.dll

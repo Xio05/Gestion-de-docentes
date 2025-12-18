@@ -1,0 +1,150 @@
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto.Login\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Documentos\DSW1\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Downloads\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+D:\Descargas\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+C:\Users\Admin\Downloads\nuevabase de datos\Proyecto de servicios web\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Alan2\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\Desarrolo de servicios web 1\Proyecto\Proyecto de servicios web\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.deps.json
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\bin\Debug\net6.0\Instituto.BL.BE.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.AssemblyReference.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfoInputs.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.AssemblyInfo.cs
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.csproj.CoreCompileInputs.cache
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Institut.D9923C7C.Up2Date
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\refint\Instituto.DL.DALC.dll
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\Instituto.DL.DALC.pdb
+E:\quinto ciclo\xiomara\Instituto\Instituto.DL.DALC\obj\Debug\net6.0\ref\Instituto.DL.DALC.dll

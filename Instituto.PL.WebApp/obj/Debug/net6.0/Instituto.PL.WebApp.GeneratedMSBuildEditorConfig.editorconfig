@@ -1,0 +1,103 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Instituto.PL.WebApp
+build_property.RootNamespace = Instituto.PL.WebApp
+build_property.ProjectDir = E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = E:\quinto ciclo\xiomara\Instituto\Instituto.PL.WebApp
+build_property._RazorSourceGeneratorDebug = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Alumno/Alumno.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWx1bW5vXEFsdW1uby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Alumno/EditarAlumno.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWx1bW5vXEVkaXRhckFsdW1uby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Alumno/NuevoAlumno.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWx1bW5vXE51ZXZvQWx1bW5vLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Curso/Curso.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3Vyc29cQ3Vyc28uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Curso/EditarCurso.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3Vyc29cRWRpdGFyQ3Vyc28uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Curso/NuevoCurso.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3Vyc29cTnVldm9DdXJzby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Curso/VerCurso.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3Vyc29cVmVyQ3Vyc28uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Docente/Docente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxEb2NlbnRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Docente/EditarDocente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxFZGl0YXJEb2NlbnRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Docente/NuevoDocente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxOdWV2b0RvY2VudGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Docente/VerDocente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxWZXJEb2NlbnRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Login/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Login/Registro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cUmVnaXN0cm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Reporte/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/VistasCursos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlzdGFzQ3Vyc29zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/quinto ciclo/xiomara/Instituto/Instituto.PL.WebApp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-0jpavf0sbt

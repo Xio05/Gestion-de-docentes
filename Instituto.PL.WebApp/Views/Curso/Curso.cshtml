@@ -1,0 +1,98 @@
+﻿@model List<Instituto.BL.BE.CursoBE>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Administración de Cursos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0f2f5;
+        }
+
+        .card {
+            border-radius: 15px;
+        }
+
+        .table-hover tbody tr:hover {
+            background-color: #e3f2fd;
+            cursor: pointer;
+        }
+
+        .btn-ver {
+            background-color: #2563eb;
+            color: white;
+        }
+
+            .btn-ver:hover {
+                background-color: #1e40af;
+                color: white;
+            }
+
+        th, td {
+            vertical-align: middle !important;
+        }
+
+        .btn-sm {
+            min-width: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold text-primary">Administración de Cursos</h2>
+            <a href="@Url.Action("NuevoCurso", "Curso")" class="btn btn-success btn-lg shadow-sm">
+                ➕ Nuevo Curso
+            </a>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-body p-0">
+                <table class="table table-hover mb-0 align-middle">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>ID</th>
+                            <th>Curso</th>
+                            <th>Créditos</th>
+                            <th>Docente</th>
+                            <th>Estado</th>
+                            <th class="text-center">Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var C in Model)
+                        {
+                            <tr>
+                                <td>@C.cursoID</td>
+                                <td>@C.cursoNombre</td>
+                                <td>@C.cursoCreditos</td>
+                                <td>@C.docenteBE?.Nombre @C.docenteBE?.Apellido</td>
+                                <td>@C.estadoBE?.EstadoNombre</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("Editar", "Curso", new { id = C.cursoID })"
+                                       class="btn btn-sm btn-warning me-1 shadow-sm">
+                                        ✏️ Editar
+                                    </a>
+
+                                    <a href="@Url.Action("Eliminar", "Curso", new { cursoID = C.cursoID })"
+                                       class="btn btn-sm btn-danger me-1 shadow-sm"
+                                       onclick="return confirm('¿Seguro que deseas eliminar este curso?');">
+                                        🗑️ Eliminar
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
